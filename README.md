@@ -1,2 +1,2 @@
 # network-mapper
-python tkinter based network mapper
+python scapy based network mapper
